@@ -13,7 +13,7 @@ static inline long write(int fd, const void *buf, long count) {
 
 static inline void exit(int status) { syscall1(status, 60); }
 
-void _start() {
+void _start(void) {
     write(1, "Hello, World!\n", 14);
     exit(0);
 }
