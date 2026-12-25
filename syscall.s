@@ -44,7 +44,7 @@ syscall3:
 	.global syscall4
 syscall4:
 	mov r10, rcx		# move a4 from rcx to r10 (a1..a3 already in rdi, rsi, rdx)
-	mov rax, r8			# move syscall number to rax
+	mov rax, r8		# move syscall number to rax
 	syscall
 	ret
 
